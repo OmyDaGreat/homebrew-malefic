@@ -1,20 +1,20 @@
 class Kommit < Formula
   desc "Conventional commit message generator driven by a YAML config"
   homepage "https://github.com/OmyDaGreat/Kommit"
-  version "5.1.1"
+  version "5.2.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/OmyDaGreat/Kommit/releases/download/v5.1.1/kommit-macos-arm64.tar.gz"
-      sha256 "0fa7959009b9a2c552dea224d3b4fae4c62455dce5600582256be0d4f1d0309b"
+      url "https://github.com/OmyDaGreat/Kommit/releases/download/v5.2.0/kommit-macos-arm64.tar.gz"
+      sha256 "024618324c6bfd334beb1d13d7454fc101256e6e2f40f872d9a61bf5f38a24f8"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/OmyDaGreat/Kommit/releases/download/v5.1.1/kommit-linux-x64.tar.gz"
-      sha256 "5259fcac7c802310aad7a1e6de504569be0714216b9d31c5546dcb40a52444fa"
+      url "https://github.com/OmyDaGreat/Kommit/releases/download/v5.2.0/kommit-linux-x64.tar.gz"
+      sha256 "23b1c427a6569858cf5372c35c6dfb6aec3a90adef229bfdc3871b1ea77c0b72"
     end
   end
 
